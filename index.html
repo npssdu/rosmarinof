@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rosmarinof · Experiencia Sensorial · Pital, Huila</title>
+  <meta name="description" content="Rosmarinof, Experiencia Sensorial. Comidas rápidas, platos de la casa, para compartir, platos fuertes y bebidas en Pital, Huila. Pide por WhatsApp al 320 4334161.">
+  <meta name="theme-color" content="#050805">
+  <meta property="og:title" content="Rosmarinof · Experiencia Sensorial">
+  <meta property="og:description" content="Conoce nuestra carta y haz tu pedido por WhatsApp. Calle 6 # 11 - 84, Pital - Huila.">
+  <meta property="og:image" content="assets/img/portada.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/logos/mini-logo-verde.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,500&family=Montserrat:wght@400;500;600;700&family=Roboto+Slab:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="frame frame-left" aria-hidden="true"></div>
+  <div class="frame frame-right" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a class="nav-brand" href="#inicio" aria-label="Rosmarinof, inicio">
+      <img src="assets/logos/mini-logo-verde.svg" alt="" width="30" height="40">
+      <span>Rosmarinof</span>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#carta">Carta</a>
+      <a href="#visitanos">Visítanos</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-small" href="https://wa.me/573204334161?text=Hola%20Rosmarinof%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pedir ahora</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-badge glow">
+          <img src="assets/logos/mini-logo.svg" alt="" width="120" height="158">
+        </div>
+        <h1 class="hero-logo glow">
+          <img src="assets/logos/logo-grande.svg" alt="Rosmarinof" width="640" height="232">
+        </h1>
+        <p class="hero-slogan">
+          <img src="assets/logos/slogan-verde.svg" alt="Experiencia Sensorial" width="420" height="41">
+        </p>
+        <p class="hero-place">Pital · Huila</p>
+        <div class="hero-cta">
+          <a class="btn" href="#carta">Ver la carta</a>
+          <a class="btn btn-ghost" href="https://wa.me/573204334161?text=Hola%20Rosmarinof%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#carta" aria-label="Bajar a la carta"></a>
+    </section>
+
+    <div class="ornament" aria-hidden="true"></div>
+
+    <!-- CARTA -->
+    <section class="section carta" id="carta">
+      <header class="section-head">
+        <h2 class="title">Nuestra Carta</h2>
+        <p class="lead">Toca <strong>Pedir</strong> en cualquier plato y te llevamos a WhatsApp con tu pedido listo.</p>
+      </header>
+
+      <div class="filters" role="tablist" aria-label="Categorías de la carta">
+        <button class="chip is-active" data-filter="todo" role="tab" aria-selected="true">Todo</button>
+        <button class="chip" data-filter="rapidas" role="tab" aria-selected="false">Comidas Rápidas</button>
+        <button class="chip" data-filter="picantico" role="tab" aria-selected="false">¡Picantico!</button>
+        <button class="chip" data-filter="casa" role="tab" aria-selected="false">De la Casa</button>
+        <button class="chip" data-filter="compartir" role="tab" aria-selected="false">Para Compartir</button>
+        <button class="chip" data-filter="fuertes" role="tab" aria-selected="false">Platos Fuertes</button>
+        <button class="chip" data-filter="bebidas" role="tab" aria-selected="false">Bebidas</button>
+      </div>
+
+      <!-- Comidas Rápidas -->
+      <article class="cat" data-cat="rapidas">
+        <div class="cat-art">
+          <img src="assets/img/burger.png" alt="" loading="lazy">
+          <img src="assets/img/hotdog.png" alt="" loading="lazy">
+          <img src="assets/img/sandwich.png" alt="" loading="lazy">
+        </div>
+        <div class="panel">
+          <h3 class="cat-title">Comidas Rápidas</h3>
+          <ul class="items">
+            <li class="item">
+              <div class="item-row"><span class="item-name">Hamburguesa <em class="item-note">(Pan - Patacón)</em></span><span class="price">$15.000</span></div>
+              <p class="item-desc">Carne artesanal, jamón, queso, porción de papas a la francesa.</p>
+              <button class="order" data-item="Hamburguesa">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Perro Caliente</span><span class="price">$10.000</span></div>
+              <p class="item-desc">Salchicha cocida, queso, salsas.</p>
+              <button class="order" data-item="Perro Caliente">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Salchipapa</span><span class="price">$15.000</span></div>
+              <p class="item-desc">Salchichas, papas a la francesa, huevos de codorniz.</p>
+              <button class="order" data-item="Salchipapa">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Sándwich</span><span class="price">$10.000</span></div>
+              <p class="item-desc">Jamón, queso, verduras.</p>
+              <button class="order" data-item="Sándwich">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Mazorcada</span><span class="price">$15.000</span></div>
+              <p class="item-desc">Maíz tierno, pollo, carne, papas a la francesa, queso.</p>
+              <button class="order" data-item="Mazorcada">Pedir</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Picantico -->
+      <article class="cat cat-reverse" data-cat="picantico">
+        <div class="cat-art">
+          <img src="assets/img/tacos.png" alt="" loading="lazy">
+          <img src="assets/img/salad.png" alt="" loading="lazy">
+        </div>
+        <div class="panel">
+          <h3 class="cat-title"><img class="chili" src="assets/img/chili.png" alt="" width="40" height="37">¡Picantico, Picantico!</h3>
+          <ul class="items items-2">
+            <li class="item">
+              <div class="item-row"><span class="item-name">Burro</span><span class="price">$12.000</span></div>
+              <p class="item-desc">Carne, pollo, chicharrón, verduras.</p>
+              <button class="order" data-item="Burro">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Tacos</span><span class="price">$7.000</span></div>
+              <p class="item-desc">Carne, pollo, chicharrón, verduras.</p>
+              <button class="order" data-item="Tacos">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Nachos Mixtos</span><span class="price">$16.000</span></div>
+              <p class="item-desc">Queso rallado, con opción de dos carnes.</p>
+              <button class="order" data-item="Nachos Mixtos">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Patacón Mixto</span><span class="price">$14.000</span></div>
+              <p class="item-desc">Carne desmechada, poquito de todo.</p>
+              <button class="order" data-item="Patacón Mixto">Pedir</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- De la Casa + Para Compartir -->
+      <div class="cat-pair">
+        <article class="cat cat-solo" data-cat="casa">
+          <div class="cat-art cat-art-small"><img src="assets/img/grill.png" alt="" loading="lazy"></div>
+          <div class="panel">
+            <h3 class="cat-title">De la Casa</h3>
+            <ul class="items">
+              <li class="item">
+                <div class="item-row"><span class="item-name">Perro Maduro</span><span class="price">$12.000</span></div>
+                <p class="item-desc">Maduro asado, queso, salchicha, salsa.</p>
+                <button class="order" data-item="Perro Maduro">Pedir</button>
+              </li>
+              <li class="item">
+                <div class="item-row"><span class="item-name">Arepa Rellena</span><span class="price">$10.000</span></div>
+                <p class="item-desc">Carne, pollo, chicharrón, salchicha, verduras.</p>
+                <button class="order" data-item="Arepa Rellena">Pedir</button>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="cat cat-solo" data-cat="compartir">
+          <div class="cat-art cat-art-small"><img src="assets/img/steak.png" alt="" loading="lazy"></div>
+          <div class="panel">
+            <h3 class="cat-title">Para Compartir</h3>
+            <ul class="items">
+              <li class="item">
+                <div class="item-row"><span class="item-name">Parrillada</span><span class="price">$20.000</span></div>
+                <p class="item-desc">Carnes, papa, yuca, maduro.</p>
+                <button class="order" data-item="Parrillada">Pedir</button>
+              </li>
+              <li class="item">
+                <div class="item-row"><span class="item-name">Picada</span><span class="price">$20.000</span></div>
+                <p class="item-desc">Papa criolla, maduro, cerdo, pollo, res.</p>
+                <button class="order" data-item="Picada">Pedir</button>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- Platos Fuertes -->
+      <article class="cat" data-cat="fuertes">
+        <div class="cat-art"><img src="assets/img/plate.png" alt="" loading="lazy"></div>
+        <div class="panel">
+          <h3 class="cat-title">Platos Fuertes</h3>
+          <ul class="items">
+            <li class="item">
+              <div class="item-row"><span class="item-name">Bistec a Caballo</span><span class="price">$18.000</span></div>
+              <p class="item-desc">Carne, arepa, papa, huevos.</p>
+              <button class="order" data-item="Bistec a Caballo">Pedir</button>
+            </li>
+            <li class="item">
+              <div class="item-row"><span class="item-name">Churrasco</span><span class="price">$20.000</span></div>
+              <p class="item-desc">Tres carnes, maduro, papa criolla.</p>
+              <button class="order" data-item="Churrasco">Pedir</button>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Bebidas -->
+      <article class="cat cat-drinks" data-cat="bebidas">
+        <div class="panel">
+          <h3 class="cat-title">Bebidas</h3>
+          <div class="drinks">
+            <div class="drinks-col">
+              <img class="drinks-art" src="assets/img/jug.png" alt="" loading="lazy">
+              <table class="drink-table">
+                <caption class="sr-only">Jarras</caption>
+                <tbody>
+                  <tr><th scope="row">Jarra Limonada</th><td class="price">$4.000</td></tr>
+                  <tr><th scope="row">Jarra Naranjada</th><td class="price">$6.000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="drinks-col">
+              <img class="drinks-art drinks-art-bottle" src="assets/img/bottle.png" alt="" loading="lazy">
+              <table class="drink-table">
+                <caption class="sr-only">Gaseosas</caption>
+                <thead><tr><th></th><th scope="col">Personal</th><th scope="col">1.5L</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Coca Cola</th><td class="price">$2.500</td><td class="price">$6.000</td></tr>
+                  <tr><th scope="row">Sprite</th><td class="price">$2.500</td><td class="price">$6.000</td></tr>
+                  <tr><th scope="row">Quatro</th><td class="price">$2.500</td><td class="price">$6.000</td></tr>
+                  <tr><th scope="row">Ginger</th><td class="price">$2.500</td><td class="price">$6.000</td></tr>
+                  <tr><th scope="row">Kola</th><td class="price">$2.500</td><td class="price">$6.000</td></tr>
+                  <tr><th scope="row">Pepsi</th><td class="price">$2.500</td><td class="na">—</td></tr>
+                  <tr><th scope="row">Manzana</th><td class="price">$2.500</td><td class="na">—</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <p class="carta-download">
+        <a href="assets/carta-rosmarinof.pdf" target="_blank" rel="noopener">Descargar la carta en PDF</a>
+      </p>
+    </section>
+
+    <div class="ornament" aria-hidden="true"></div>
+
+    <!-- VISÍTANOS -->
+    <section class="section visit" id="visitanos">
+      <header class="section-head">
+        <h2 class="title">Visítanos</h2>
+        <p class="lead">Calle 6 # 11 - 84 (Barrio Eciador)<br>Pital - Huila</p>
+      </header>
+      <div class="map-wrap">
+        <iframe title="Ubicación de Rosmarinof en el mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Calle%206%20%2311-84%2C%20Pital%2C%20Huila%2C%20Colombia&z=16&output=embed"></iframe>
+      </div>
+      <p class="map-link"><a href="https://www.google.com/maps/search/?api=1&query=Calle%206%20%2311-84%2C%20Pital%2C%20Huila%2C%20Colombia" target="_blank" rel="noopener">Abrir en Google Maps</a></p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact" id="contacto">
+      <header class="section-head">
+        <h2 class="title">Contacto</h2>
+      </header>
+      <a class="phone glow-text" href="tel:+573204334161">320 4334161</a>
+      <div class="socials">
+        <a class="social" href="https://wa.me/573204334161" target="_blank" rel="noopener" aria-label="WhatsApp 320 4334161">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <a class="social" href="https://www.instagram.com/rrosmarinof/" target="_blank" rel="noopener" aria-label="Instagram @rrosmarinof">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7.9a6.6 6.6 0 0 0-1.8-4.7A6.6 6.6 0 0 0 15.4 1.4C13.5 1.3 10.5 1.3 8.6 1.4A6.6 6.6 0 0 0 3.9 3.2 6.6 6.6 0 0 0 2.1 7.9c-.1 1.9-.1 6.3 0 8.2a6.6 6.6 0 0 0 1.8 4.7 6.6 6.6 0 0 0 4.7 1.8c1.9.1 6.9.1 8.8 0a6.6 6.6 0 0 0 4.7-1.8 6.6 6.6 0 0 0 1.8-4.7c.1-1.9.1-6.3 0-8.2zm-2.4 10.2a3.4 3.4 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.6.4s-4.4.1-5.6-.4a3.4 3.4 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.6s-.1-4.4.4-5.6a3.4 3.4 0 0 1 1.9-1.9C7.6 4.5 10.7 4.6 12 4.6s4.4-.1 5.6.4a3.4 3.4 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.6s.1 4.4-.4 5.6z"/></svg>
+          <span>@rrosmarinof</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logos/logo-grande-verde.svg" alt="Rosmarinof" width="220" height="80" loading="lazy">
+    <p>Experiencia Sensorial · Pital - Huila</p>
+    <p class="small">© <span id="year">2026</span> Rosmarinof. Precios en pesos colombianos (COP).</p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/573204334161?text=Hola%20Rosmarinof%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
